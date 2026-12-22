@@ -45,6 +45,7 @@ Supported coins list (:zap: means lightning is supported):
 - Ergon
 - Litecoin (:zap:)
 - Groestlcoin (:zap:)
+- MazaCoin (receive-only SDK client; requires compatible daemon)
 
 To use proxy, install optional dependencies:
 
