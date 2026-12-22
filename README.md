@@ -18,6 +18,7 @@ Coins support(⚡ means lightning is supported):
 - Ergon
 - Litecoin (⚡)
 - Groestlcoin (⚡)
+- MazaCoin (receive-only SDK client; requires compatible daemon)
 
 Main focus is Bitcoin.
 
