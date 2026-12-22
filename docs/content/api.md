@@ -74,6 +74,19 @@ calling lightning methods.
 
 ::: bitcart.coins.grs.GRS
 
+### TRI
+
+TRI is a receive-only client for a compatible Bitcart-protocol service (default port 5012),
+not a client for the raw Classic node RPC. Invoice amounts are denominated in TRI
+with six decimal places (one atomic unit is 0.000001 TRI). Use strings, integers or
+`Decimal`; Bitcoin's satoshi converters do not apply. `amount_TRI` is converted
+without rounding. Lightning and high-level payouts are not supported; the generic
+`server` RPC proxy is not an authorization boundary. A compatible daemon must
+independently reject unsupported spending methods. Production daemon availability
+and deployment are separate from installing the SDK.
+
+::: bitcart.coins.tri.TRI
+
 ## Utilities
 
 ::: bitcart.utils
